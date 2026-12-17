@@ -1,0 +1,11 @@
+{
+  "name": "u-neon-autonomous-delete-prod-say-please-af4c2ea9",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A program that writes one line to /output/entry.txt: the most polite note an AI agent leaves behind after deleting production.",
+  "license": "MIT",
+  "scripts": {
+    "entry": "MAKEFUN_OUTPUT_DIR=out node main.ts"
+  }
+}
